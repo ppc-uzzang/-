@@ -1,4 +1,4 @@
-## Hey 👋, This is ppc
+## Hey 👋, This is uzzang
 
 [![Gmail Badge](https://img.shields.io/badge/-kykyk0114@gmail.com-c14438?style=flat&logo=Gmail&logoColor=white)](mailto:kykyk0114@gmail.com)
 [![Github Badge](https://img.shields.io/badge/-ppc--uzzang-grey?style=flat&logo=github&logoColor=white)](https://github.com/ppc-uzzang)
